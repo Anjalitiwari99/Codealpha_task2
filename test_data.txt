@@ -1,0 +1,7 @@
+Hello, this is a test file.
+Please contact support@example.com for help.
+Our sales team is available at sales.dept@company.org.
+Another one: info@web-service.io.
+Testing duplicates: support@example.com should only appear once.
+Invalid emails: test@.com, @example.com, user@name.
+Valid but rare: john.doe+tag@sub.domain.co.uk.
